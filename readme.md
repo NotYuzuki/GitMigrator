@@ -37,14 +37,15 @@ $env:GH_HOST = "github.gatech.edu"
 
 # Run the script
 .\script1_clone_gatech_repos.ps1
-
+```
 ### 2. Push cloned repositories to personal GitHub
 
 **Script:** `script2_push_to_personal.ps1`
 
-# Update your personal GitHub username
+#### Update your personal GitHub username
 $GithubUser = "YOUR_GITHUB_USERNAME"
 
 ```powershell
 # Run the script
 .\script2_push_to_personal.ps1
+```
